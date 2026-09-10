@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="formEvents_validation_assignment.css">
+</head>
+<body>
+    <form action="" id="UserName">
+        <label for="name">Enter your name</label>
+        <input type="text" id="name" name="username">
+        <button type="submit">submit</button>
+      
+
+    </form>
+       <h2 class="hidden">Form submitted successfully!</h2>
+   <textarea name="" id="textArea">enter here</textarea>
+<br>
+   <select name="skills" id="skills">
+    <option value="HTML">HTML</option>
+    <option value="CSS">CSS</option>
+    <option value="JavaScript">JavaScript</option>
+   
+   </select>
+ <br>
+   <label for="backGround">Focus below</label>
+   <br>
+   <input type="text" id="backGround" name="">
+   <br>
+   <label for="message">Blur Event</label>
+   <br>
+   <input type="text" id="message" name="">
+   <br>
+   <br>
+
+
+     <form action="" id="form">
+        <div>
+            <label for="name">Enter your name</label>
+        <input type="text" id="name" name="username"> 
+        <span class="error" style="color: red;"></span>
+        </div>
+       <div>
+         <label for="email">Enter your email</label>
+        <input type="email" id="email" name="useremail"> 
+        <span class="error" style="color: red;"></span>
+       </div>
+       <div>
+         <label for="password">Enter your password</label>
+        <input type="password" id="password" name="userpassword">
+        <span class="error" style="color: red;"></span> 
+       </div>
+       <button type="submit">submit</button>
+    </form>
+    <script src="formEvents_validation_assignment.js"></script>
+</body>
+</html>
